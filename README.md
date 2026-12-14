@@ -1,11 +1,12 @@
+# As of 12/2/2026, utacore is no longer recieving updates or support, this project has been scraped but will still stay available online.
+
+# Original ReadMe
 README updated to UTACORE v2.0 features on 3/26/2026
 # UTACORE
 
 ## IMPORTANT!!!
 **THE FILES IN THE MAIN REPOSITORY ARE NOT UPDATED, IT IS THE BASE VERSION OF UTACORE. PLEASE DOWNLOAD UTACORE FROM THE "RELEASES" PAGE IF YOU WANT THE NEW FEATURES AND BUG FIXES!!!**
 
-## REPORT BUGS HERE
-VOCACORD SERVER: https://discord.gg/QuqQSJhqUe
 
 ## ABOUT
 UTACORE is a Windows desktop builder for reusable UTAU voicebank installer `.exe` files inspired by the VOCALOID voicebank installers.
